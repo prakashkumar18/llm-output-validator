@@ -58,3 +58,12 @@ User Prompt → Gemini API → Validation → Retry (if invalid) → Valid Respo
 * Function calling
 * Streaming validation
 * Dashboard
+
+
+
+Author
+Prakash Kumar
+
+B.Tech CSE
+
+Sikkim Manipal Institute of Technology
